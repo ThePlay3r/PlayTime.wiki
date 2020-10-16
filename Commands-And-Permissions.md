@@ -12,7 +12,7 @@ Player needs to have permission `playtime.use` to use any of these.
 
 ----
 #### `/playtime [player]`
-**Perission**: <br>
+**Permission**: <br>
 playtime.use <br>
 playtime.use.others
 
@@ -28,7 +28,7 @@ Opens main menu with times to player.
 
 ----
 #### `/playtime help`
-**Perission**: <br>
+**Permission**: <br>
 playtime.use
 
 **Description**: <br>
